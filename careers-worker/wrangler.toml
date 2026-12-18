@@ -1,0 +1,22 @@
+name = "azd-careers"
+main = "src/worker.js"
+compatibility_date = "2026-10-01"
+workers_dev = true
+
+# Production switch (NOT active yet): uncomment to serve azdglobal.com/careers
+# routes = [
+#   { pattern = "azdglobal.com/careers*", zone_name = "azdglobal.com" },
+#   { pattern = "www.azdglobal.com/careers*", zone_name = "azdglobal.com" },
+# ]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "azdglobal-leads"
+database_id = "12db9c6f-944d-4061-9efb-42d708023e6a"
+
+[vars]
+AIRTABLE_BASE_ID = "appm8VF1VzJvdHMO8"
+AIRTABLE_TEAM_TABLE = "tbl5YPDQ3c32j78KQ"
+# Set as secrets, never commit:
+#   wrangler secret put OWNER_WHATSAPP   (digits only, e.g. 16076639669)
+#   wrangler secret put AIRTABLE_TOKEN   (Airtable PAT, data.records:write on AZD Command CRM)
