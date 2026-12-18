@@ -9,7 +9,7 @@
 Spam protection: a honeypot field, server-side validation, and a limit of 6 applications per IP per hour (D1 `rate_limits`).
 
 ## Preview
-https://azd-careers.shahedul.workers.dev/careers (uses the live D1 database, so real submissions are stored)
+Not deployed yet. To preview without touching azdglobal.com, run `wrangler deploy`: it serves https://azd-careers.shahedul.workers.dev/careers with no routes on azdglobal.com. The preview writes to the live D1 database, so test submissions show up as real applications.
 
 ## Settings
 | Variable | Type | Value |
